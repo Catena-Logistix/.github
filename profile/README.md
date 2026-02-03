@@ -1,4 +1,4 @@
-# 🔗 CatenaLogistix
+# 🔗 Catena Logistix
 
 ### ✨ Efficient, Faster, Smarter Supply Chain Visibility Simplified
 
